@@ -1,0 +1,18 @@
+[project]
+name = "stocks"
+version = "0.1.0"
+description = "Financial metrics collector for stock analysis with historical data from 2018-2025"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "requests>=2.31.0",
+    "pandas>=2.0.0", 
+    "yfinance>=0.2.20",
+    "alpha_vantage>=2.3.1",
+    "beautifulsoup4>=4.12.0",
+    "lxml>=4.9.0",
+    "python-dotenv>=1.0.0",
+    "matplotlib>=3.7.0",
+    "seaborn>=0.12.0",
+    "numpy>=1.24.0"
+]
